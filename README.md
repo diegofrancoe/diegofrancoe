@@ -1,28 +1,22 @@
 <p align="center">
   <a href="https://www.diegofrancoe.com/">
-    <img src="./assets/profile-header.svg" width="100%" alt="Diego Franco — AI Product Developer" />
+    <img src="./assets/profile-header.svg" width="100%" alt="Diego Franco Echeverri — AI Product Developer" />
   </a>
 </p>
 
 
 
-## AI Product Developer
+# Diego Franco Echeverri | AI Product Developer
 
-I design, build and bring digital products to life.
+I design and build digital products that turn business workflows into usable applications. My work combines product design, full-stack development, and applied AI where it adds value.
 
-My work combines **Product Design (UX/UI), Full-Stack Development and Applied AI** to create intuitive, functional and scalable digital experiences.
-
-From the first idea to a working product, I work across the entire development process — understanding user needs, designing interfaces, building applications and integrating AI-powered features and automations.
-
-I enjoy creating products that not only look great, but also solve real problems and make technology easier to use.
-
-**What I build:** Web Applications · Digital Products · AI-Powered Applications · CRM & ERP Platforms · E-commerce · UX/UI Experiences
+[Portfolio](https://www.diegofrancoe.com/) · [Naval B2B platform](https://github.com/diegofrancoe/naval-web-platform) · [Ceniza website](https://github.com/diegofrancoe/ceniza-digital-platform) · [40+ Commerce](https://github.com/diegofrancoe/cuarentamas-commerce)
 
 <img src="./assets/section-featured.svg" width="100%" alt="AI-powered products" />
 
 | Project | Focus | Access |
 |---|---|---|
-| **CENIZA — AI-Powered CRM** | End-to-end product design, UX\/UI, full-stack application and AI-powered workflows | [Live demo](https://ceniza-crm.vercel.app/) · [Case study](https://www.diegofrancoe.com/proyectos/ceniza) |
+| **Ceniza — AI-powered CRM (private)** | CRM design and development, with Alba as a contextual AI assistant | [Case study](https://www.diegofrancoe.com/proyectos/ceniza) |
 | **NAVAL — Business Operations Platform** | Private ERP product in development, with operational UX/UI and dashboards; internal AI agents are planned | [Case study](https://www.diegofrancoe.com/proyectos/naval) |
 
 <img src="./assets/section-product-design.svg" width="100%" alt="Web and digital experiences" />
@@ -33,11 +27,13 @@ I enjoy creating products that not only look great, but also solve real problems
 | **CENIZA — Website** | Creative web design, responsive interfaces and digital brand experience | [Website](https://cenizaproducciones.com/) |
 | **NAVAL — B2B Platform** | B2B website UX\/UI, product catalog and AI-assisted customer experience | [Website](https://www.productosnaval.com/) |
 | **Bernardo Franco — Portfolio** | Custom portfolio design, responsive layouts and interactive web experience | [Website](https://bernardofrancoe.com/) |
-| **Diego Franco — Portfolio** | Personal portfolio for AI product development, UX\/UI and interactive digital projects | [Website](https://www.diegofrancoe.com/) |
+| **Diego Franco Echeverri — Portfolio** | Personal portfolio for AI product development, UX\/UI and interactive digital projects | [Website](https://www.diegofrancoe.com/) |
 
 > **Privacy by design:** production business data, credentials and sensitive operational systems remain private. Public demos and portfolio evidence are separated from real production information.
 
 <img src="./assets/section-architecture.svg" width="100%" alt="Behind the product" />
+
+<details><summary><strong>Explore the architecture</strong></summary>
 
 ### CENIZA — AI-Powered Full-Stack CRM
 
@@ -156,6 +152,8 @@ flowchart LR
 ~~~
 
 40+ combines a public e-commerce experience with WhatsApp-assisted purchasing, secure lead capture and automated customer communication. The Ritual 40+ flow validates customer submissions and automatically delivers the e-book while sending the customer information internally for follow-up. The current purchase journey connects directly to WhatsApp, while the architecture can support additional integrations such as payment providers, a custom CRM and expanded commerce or customer-automation workflows.
+
+</details>
 
 <img src="./assets/section-process.svg" width="100%" alt="My product development process" />
 
