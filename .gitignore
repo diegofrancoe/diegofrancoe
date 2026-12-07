@@ -1,0 +1,12 @@
+
+
+# Private configuration and generated development output
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+output/
+outputs/
+.vercel/
+*.log

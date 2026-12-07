@@ -197,3 +197,7 @@ Deploy & Improve
 <p align="center">
   <strong>AI Product Development · Product UX/UI · Full-Stack Applications · Applied AI</strong>
 </p>
+
+## Cloud development
+
+See [CLOUD.md](CLOUD.md) for the consolidated branch, browser setup, private configuration and verification steps.
